@@ -1,0 +1,126 @@
+{
+ "by_user": [
+  {
+   "user": "counsel",
+   "visible_chunks": 105,
+   "methods": {
+    "bm25": {
+     "p5": 0.6923,
+     "recall10": 0.7718,
+     "mrr": 0.7949,
+     "ndcg10": 0.7482,
+     "questions": 13
+    },
+    "lsa": {
+     "p5": 0.7077,
+     "recall10": 0.7846,
+     "mrr": 0.8571,
+     "ndcg10": 0.7596,
+     "questions": 13
+    },
+    "hybrid": {
+     "p5": 0.7231,
+     "recall10": 0.7718,
+     "mrr": 0.8205,
+     "ndcg10": 0.7509,
+     "questions": 13
+    }
+   },
+   "abstains_on_unanswerable": true
+  },
+  {
+   "user": "analyst_alpha",
+   "visible_chunks": 31,
+   "methods": {
+    "bm25": {
+     "p5": 0.4,
+     "recall10": 0.9583,
+     "mrr": 0.8958,
+     "ndcg10": 0.9014,
+     "questions": 12
+    },
+    "lsa": {
+     "p5": 0.4,
+     "recall10": 0.9583,
+     "mrr": 0.8958,
+     "ndcg10": 0.895,
+     "questions": 12
+    },
+    "hybrid": {
+     "p5": 0.4,
+     "recall10": 0.9583,
+     "mrr": 0.8958,
+     "ndcg10": 0.9017,
+     "questions": 12
+    }
+   },
+   "abstains_on_unanswerable": true
+  },
+  {
+   "user": "analyst_beta",
+   "visible_chunks": 31,
+   "methods": {
+    "bm25": {
+     "p5": 0.4,
+     "recall10": 0.9167,
+     "mrr": 0.8958,
+     "ndcg10": 0.8853,
+     "questions": 12
+    },
+    "lsa": {
+     "p5": 0.4,
+     "recall10": 0.9167,
+     "mrr": 0.8958,
+     "ndcg10": 0.8853,
+     "questions": 12
+    },
+    "hybrid": {
+     "p5": 0.4,
+     "recall10": 0.9167,
+     "mrr": 0.8958,
+     "ndcg10": 0.8853,
+     "questions": 12
+    }
+   },
+   "abstains_on_unanswerable": true
+  },
+  {
+   "user": "viewer",
+   "visible_chunks": 14,
+   "methods": {
+    "bm25": {
+     "p5": 0.2364,
+     "recall10": 0.9545,
+     "mrr": 0.9394,
+     "ndcg10": 0.9406,
+     "questions": 11
+    },
+    "lsa": {
+     "p5": 0.2364,
+     "recall10": 1.0,
+     "mrr": 0.9394,
+     "ndcg10": 0.9631,
+     "questions": 11
+    },
+    "hybrid": {
+     "p5": 0.2364,
+     "recall10": 1.0,
+     "mrr": 0.9394,
+     "ndcg10": 0.9631,
+     "questions": 11
+    }
+   },
+   "abstains_on_unanswerable": true
+  }
+ ],
+ "acl": {
+  "results_checked": 2522,
+  "leaks": 0
+ },
+ "classifier": {
+  "clauses": 84,
+  "exact_match": 0.9167,
+  "high_exposure_precision": 1.0,
+  "high_exposure_recall": 0.9394
+ }
+}
